@@ -113,13 +113,13 @@
 
 ### Tin
 
-* He tried using Lighthouse to test the performance, but it did not work properly with Svelte because the error page was not recognized.
+* Conflicts when Jasin merges to `main` (probably the `back-button`).
 
 ### Isaac
 
-* The styling of the grid and the masks on the mugshots still needs some improvement.
+* At the moment, I don't have any problems, but maybe I will have some later.
 
 ### Jasin
 
-* At the moment, I don't have any problems, but maybe I will have some later.
+* Probably `back-button` when merging
 
