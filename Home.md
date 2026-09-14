@@ -92,19 +92,20 @@
 
 ### Tin
 
-* Create a pull request to merge his work into the main branch.
+* Help my team
 
 ### Isaac
 
-* Add animations.
-* Add more interactive features.
-* Maybe add something with tabs.
+* Merge to `main`
+* Make a global stylesheet (styleguide.css)
 
 ### Jasin
 
-* Continue and finish the detail page.
-* Add the countdown clock component.
-* Maybe add animations to the clock or the detail page.
+* Push to `main`
+* Make detailpage responsive
+* WCAG audit
+* Make a global stylesheet (styleguide.css)
+
 
 ---
 
