@@ -123,3 +123,55 @@
 
 * Probably `back-button` when merging
 
+---
+
+# Stand-up | 16-09-2026
+
+## 1. What have I done since the last stand-up?
+
+### Tin
+
+* Reviewed Jasin his pull request
+
+### Isaac
+
+* Made the ReadMe
+* Reviewed Jasin his pull request
+
+### Jasin
+
+* Made the detail page
+* Rebased the code on the detail page
+* Fixing code from the received review on the pull request
+
+## 2. What am I going to do today?
+
+### Tin
+
+* Work on the feedback that I received from Joost
+* Adding view transitions from the overview page to the detail page
+
+### Isaac
+
+* Working on the feedback that I received from Joost
+* Make the website go live with Netlify
+
+### Jasin
+
+* Working on the feedback that I received from Joost
+* Pushing to main
+* Making the styleguide
+
+## 3. What challenges do I expect, and can the team help?
+
+### Tin
+
+* Nothing
+
+### Isaac
+
+* Nothing
+
+### Jasin
+
+* Nothing
